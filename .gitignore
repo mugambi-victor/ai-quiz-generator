@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+frontend/dist/
+*.local
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Uploads (local dev)
+uploads/
